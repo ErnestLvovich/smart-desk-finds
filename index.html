@@ -21,11 +21,18 @@
             grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
     .card { background: var(--card); border: 1px solid #1f2933;
             border-radius: 14px; overflow: hidden; display: flex;
-            flex-direction: column; transition: transform .15s; }
+            flex-direction: column; height: 100%; transition: transform .15s; }
     .card:hover { transform: translateY(-3px); border-color: var(--accent-dark); }
-    .card .photo { aspect-ratio: 1 / 1; background: #ffffff; padding: 16px; }
-    .card .photo img { width: 100%; height: 100%; object-fit: contain;
-                       display: block; }
+    .photo { width: 100%; aspect-ratio: 1 / 1; overflow: hidden;
+             display: flex; align-items: center; justify-content: center;
+             background: #fff; padding: 16px; box-sizing: border-box; }
+    .photo img { width: 100%; height: 100%; object-fit: contain;
+                 display: block; }
+    .card .btn { margin-top: auto; }
+    .rate { position: relative; display: inline-block; line-height: 1.2; }
+    .rate .empty { color: #374151; }
+    .rate .full { position: absolute; top: 0; left: 0; color: #fbbf24;
+                   overflow: hidden; white-space: nowrap; }
     .card .body { padding: 14px 16px 18px; display: flex; flex-direction: column;
                   gap: 8px; flex: 1; }
     .card h2 { font-size: 1.05rem; margin: 0; }
@@ -41,10 +48,7 @@
     @media (min-width: 760px) {
       .product-layout { grid-template-columns: 380px minmax(0, 1fr); }
     }
-    .product-layout .photo { aspect-ratio: 1 / 1; background: #ffffff;
-                             padding: 16px; border-radius: 14px; }
-    .product-layout .photo img { width: 100%; height: 100%; object-fit: contain;
-                                 display: block; }
+    .rate-note { color: var(--muted); }
     .pros-cons { display: grid; gap: 16px; grid-template-columns: 1fr; }
     @media (min-width: 600px) { .pros-cons { grid-template-columns: 1fr 1fr; } }
     .pros-cons ul { background: var(--card); border: 1px solid #1f2933;
@@ -69,7 +73,10 @@
       <h2>Anker 100W GaN USB-C Charger with Smart Display</h2>
       <div class="meta">
         <span class="price">$43.25</span>
-         &nbsp;★ 4.8
+        
+        &nbsp;<span class="rate" title="4.8 / 5"><span class="empty">★★★★★</span><span class="full" style="width: 96.0%;">★★★★★</span></span>
+        <span class="rate-note">4.8</span>
+        
       </div>
       <div class="meta">Charge 3 Devices FAST</div>
       <span class="btn">See Details &amp; Price</span>
@@ -84,7 +91,10 @@
       <h2>140W MacBook Charger with 6.6FT Magnetic Cable for Pro &amp; Air</h2>
       <div class="meta">
         <span class="price">$39.99</span>
-         &nbsp;★ 4.5
+        
+        &nbsp;<span class="rate" title="4.5 / 5"><span class="empty">★★★★★</span><span class="full" style="width: 90.0%;">★★★★★</span></span>
+        <span class="rate-note">4.5</span>
+        
       </div>
       <div class="meta">140W MACBOOK CHARGER FOR A CLEANER DESK SETUP</div>
       <span class="btn">See Details &amp; Price</span>
@@ -99,7 +109,10 @@
       <h2>Amazon Echo Spot: Smart Alarm Clock for Nightstands, Offices &amp; Kitchens</h2>
       <div class="meta">
         <span class="price">$38.24</span>
-         &nbsp;★ 4.5
+        
+        &nbsp;<span class="rate" title="4.5 / 5"><span class="empty">★★★★★</span><span class="full" style="width: 90.0%;">★★★★★</span></span>
+        <span class="rate-note">4.5</span>
+        
       </div>
       <div class="meta">SMART ALARM CLOCK FOR YOUR DESK &amp; NIGHTSTAND</div>
       <span class="btn">See Details &amp; Price</span>
@@ -114,7 +127,10 @@
       <h2>DREO Space Heater: Quiet 1500W Heat for Desk &amp; Bedroom</h2>
       <div class="meta">
         <span class="price">$25.99</span>
-         &nbsp;★ 4.6
+        
+        &nbsp;<span class="rate" title="4.6 / 5"><span class="empty">★★★★★</span><span class="full" style="width: 92.0%;">★★★★★</span></span>
+        <span class="rate-note">4.6</span>
+        
       </div>
       <div class="meta">QUIET HEAT FOR YOUR SMART DESK SETUP</div>
       <span class="btn">See Details &amp; Price</span>
@@ -129,7 +145,10 @@
       <h2>Levoit Core Mini-P Air Purifier for Desk, Bedroom &amp; Pet Odors</h2>
       <div class="meta">
         <span class="price">$37.98</span>
-         &nbsp;★ 4.6
+        
+        &nbsp;<span class="rate" title="4.6 / 5"><span class="empty">★★★★★</span><span class="full" style="width: 92.0%;">★★★★★</span></span>
+        <span class="rate-note">4.6</span>
+        
       </div>
       <div class="meta">Tiny Purifier, BIG Clean Air</div>
       <span class="btn">See Details &amp; Price</span>
@@ -144,7 +163,10 @@
       <h2>65W Surface Charger for Pro, Laptop, Go &amp; Book | 10FT Cable</h2>
       <div class="meta">
         <span class="price">$25.64</span>
-         &nbsp;★ 4.5
+        
+        &nbsp;<span class="rate" title="4.5 / 5"><span class="empty">★★★★★</span><span class="full" style="width: 90.0%;">★★★★★</span></span>
+        <span class="rate-note">4.5</span>
+        
       </div>
       <div class="meta">65W Surface CHARGER for a Clean Desk Setup</div>
       <span class="btn">See Details &amp; Price</span>
@@ -159,7 +181,10 @@
       <h2>HP Laptop Charger Replacement 65W 45W Smart Blue Tip Power Adapter</h2>
       <div class="meta">
         <span class="price">$27.99</span>
-         &nbsp;★ 4.7
+        
+        &nbsp;<span class="rate" title="4.7 / 5"><span class="empty">★★★★★</span><span class="full" style="width: 94.0%;">★★★★★</span></span>
+        <span class="rate-note">4.7</span>
+        
       </div>
       <div class="meta">DESK SETUP FIX: HP SMART BLUE TIP CHARGER</div>
       <span class="btn">See Details &amp; Price</span>
@@ -174,7 +199,10 @@
       <h2>HP 67XL Black High-Yield Ink Cartridge | Smart Home &amp; Desk Setup</h2>
       <div class="meta">
         <span class="price">$34.10</span>
-         &nbsp;★ 4.6
+        
+        &nbsp;<span class="rate" title="4.6 / 5"><span class="empty">★★★★★</span><span class="full" style="width: 92.0%;">★★★★★</span></span>
+        <span class="rate-note">4.6</span>
+        
       </div>
       <div class="meta">Smart Desk Essential: HP 67XL BLACK INK</div>
       <span class="btn">See Details &amp; Price</span>
@@ -189,7 +217,10 @@
       <h2>Apple MacBook Neo 13-inch: AI-Ready Indigo Laptop for Smart Desk Setups</h2>
       <div class="meta">
         <span class="price">$650.75</span>
-         &nbsp;★ 4.6
+        
+        &nbsp;<span class="rate" title="4.6 / 5"><span class="empty">★★★★★</span><span class="full" style="width: 92.0%;">★★★★★</span></span>
+        <span class="rate-note">4.6</span>
+        
       </div>
       <div class="meta">AI-READY MacBook Neo for Desk Setup</div>
       <span class="btn">See Details &amp; Price</span>
@@ -204,7 +235,10 @@
       <h2>Apple 2026 MacBook Air 13 M5 Midnight for Smart Desk Setup</h2>
       <div class="meta">
         <span class="price">$1028.35</span>
-         &nbsp;★ 4.7
+        
+        &nbsp;<span class="rate" title="4.7 / 5"><span class="empty">★★★★★</span><span class="full" style="width: 94.0%;">★★★★★</span></span>
+        <span class="rate-note">4.7</span>
+        
       </div>
       <div class="meta">MINIMAL desk upgrade: 2026 MacBook Air M5</div>
       <span class="btn">See Details &amp; Price</span>
@@ -219,7 +253,10 @@
       <h2>Apple 2026 MacBook Air 15 M5: Midnight Desk Setup Upgrade</h2>
       <div class="meta">
         <span class="price">$1299.00</span>
-         &nbsp;★ 4.7
+        
+        &nbsp;<span class="rate" title="4.7 / 5"><span class="empty">★★★★★</span><span class="full" style="width: 94.0%;">★★★★★</span></span>
+        <span class="rate-note">4.7</span>
+        
       </div>
       <div class="meta">MIDNIGHT MacBook Air for a CLEAN desk setup</div>
       <span class="btn">See Details &amp; Price</span>
@@ -234,7 +271,10 @@
       <h2>Apple 2026 Mac mini M6: Compact Desktop for Smart Desk Setups</h2>
       <div class="meta">
         <span class="price">$730.05</span>
-         &nbsp;★ 4.7
+        
+        &nbsp;<span class="rate" title="4.7 / 5"><span class="empty">★★★★★</span><span class="full" style="width: 94.0%;">★★★★★</span></span>
+        <span class="rate-note">4.7</span>
+        
       </div>
       <div class="meta">TINY Desk Powerhouse: M6 Mac mini</div>
       <span class="btn">See Details &amp; Price</span>
@@ -249,7 +289,10 @@
       <h2>HP 64 Black &amp; Tri-Color Ink Combo Pack for Smart Home Office Printing</h2>
       <div class="meta">
         <span class="price">$52.54</span>
-         &nbsp;★ 4.6
+        
+        &nbsp;<span class="rate" title="4.6 / 5"><span class="empty">★★★★★</span><span class="full" style="width: 92.0%;">★★★★★</span></span>
+        <span class="rate-note">4.6</span>
+        
       </div>
       <div class="meta">SMART DESK UPGRADE: SHARP HP PRINTS</div>
       <span class="btn">See Details &amp; Price</span>

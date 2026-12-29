@@ -21,11 +21,18 @@
             grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
     .card { background: var(--card); border: 1px solid #1f2933;
             border-radius: 14px; overflow: hidden; display: flex;
-            flex-direction: column; transition: transform .15s; }
+            flex-direction: column; height: 100%; transition: transform .15s; }
     .card:hover { transform: translateY(-3px); border-color: var(--accent-dark); }
-    .card .photo { aspect-ratio: 1 / 1; background: #ffffff; padding: 16px; }
-    .card .photo img { width: 100%; height: 100%; object-fit: contain;
-                       display: block; }
+    .photo { width: 100%; aspect-ratio: 1 / 1; overflow: hidden;
+             display: flex; align-items: center; justify-content: center;
+             background: #fff; padding: 16px; box-sizing: border-box; }
+    .photo img { width: 100%; height: 100%; object-fit: contain;
+                 display: block; }
+    .card .btn { margin-top: auto; }
+    .rate { position: relative; display: inline-block; line-height: 1.2; }
+    .rate .empty { color: #374151; }
+    .rate .full { position: absolute; top: 0; left: 0; color: #fbbf24;
+                   overflow: hidden; white-space: nowrap; }
     .card .body { padding: 14px 16px 18px; display: flex; flex-direction: column;
                   gap: 8px; flex: 1; }
     .card h2 { font-size: 1.05rem; margin: 0; }
@@ -41,10 +48,7 @@
     @media (min-width: 760px) {
       .product-layout { grid-template-columns: 380px minmax(0, 1fr); }
     }
-    .product-layout .photo { aspect-ratio: 1 / 1; background: #ffffff;
-                             padding: 16px; border-radius: 14px; }
-    .product-layout .photo img { width: 100%; height: 100%; object-fit: contain;
-                                 display: block; }
+    .rate-note { color: var(--muted); }
     .pros-cons { display: grid; gap: 16px; grid-template-columns: 1fr; }
     @media (min-width: 600px) { .pros-cons { grid-template-columns: 1fr 1fr; } }
     .pros-cons ul { background: var(--card); border: 1px solid #1f2933;
@@ -71,7 +75,10 @@
       
         <span class="price">$25.64</span>
       
-       &nbsp;★ 4.5 / 5
+      
+      &nbsp;<span class="rate" title="4.5 / 5"><span class="empty">★★★★★</span><span class="full" style="width: 90.0%;">★★★★★</span></span>
+      <span class="rate-note">4.5 / 5</span>
+      
     </p>
 
     
