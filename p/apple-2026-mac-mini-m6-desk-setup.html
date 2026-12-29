@@ -23,7 +23,9 @@
             border-radius: 14px; overflow: hidden; display: flex;
             flex-direction: column; transition: transform .15s; }
     .card:hover { transform: translateY(-3px); border-color: var(--accent-dark); }
-    .card img { width: 100%; aspect-ratio: 2/3; object-fit: cover; display: block; }
+    .card .photo { aspect-ratio: 1 / 1; background: #ffffff; padding: 16px; }
+    .card .photo img { width: 100%; height: 100%; object-fit: contain;
+                       display: block; }
     .card .body { padding: 14px 16px 18px; display: flex; flex-direction: column;
                   gap: 8px; flex: 1; }
     .card h2 { font-size: 1.05rem; margin: 0; }
@@ -39,7 +41,10 @@
     @media (min-width: 760px) {
       .product-layout { grid-template-columns: 380px minmax(0, 1fr); }
     }
-    .product-layout img.pin { width: 100%; border-radius: 14px; }
+    .product-layout .photo { aspect-ratio: 1 / 1; background: #ffffff;
+                             padding: 16px; border-radius: 14px; }
+    .product-layout .photo img { width: 100%; height: 100%; object-fit: contain;
+                                 display: block; }
     .pros-cons { display: grid; gap: 16px; grid-template-columns: 1fr; }
     @media (min-width: 600px) { .pros-cons { grid-template-columns: 1fr 1fr; } }
     .pros-cons ul { background: var(--card); border: 1px solid #1f2933;
@@ -54,8 +59,10 @@
   <main>
 <div class="product-layout">
   <div>
-    <img class="pin" src="../assets/pins/apple-2026-mac-mini-m6-desk-setup.jpg"
-      alt="Apple 2026 Mac mini M6: Compact Desktop for Smart Desk Setups">
+    
+    <div class="photo"><img src="../assets/img/apple-2026-mac-mini-m6-desk-setup.jpg"
+      alt="Apple 2026 Mac mini M6: Compact Desktop for Smart Desk Setups"></div>
+    
   </div>
   <div>
     <h1>Apple 2026 Mac mini M6: Compact Desktop for Smart Desk Setups</h1>

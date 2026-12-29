@@ -23,7 +23,9 @@
             border-radius: 14px; overflow: hidden; display: flex;
             flex-direction: column; transition: transform .15s; }
     .card:hover { transform: translateY(-3px); border-color: var(--accent-dark); }
-    .card img { width: 100%; aspect-ratio: 2/3; object-fit: cover; display: block; }
+    .card .photo { aspect-ratio: 1 / 1; background: #ffffff; padding: 16px; }
+    .card .photo img { width: 100%; height: 100%; object-fit: contain;
+                       display: block; }
     .card .body { padding: 14px 16px 18px; display: flex; flex-direction: column;
                   gap: 8px; flex: 1; }
     .card h2 { font-size: 1.05rem; margin: 0; }
@@ -39,7 +41,10 @@
     @media (min-width: 760px) {
       .product-layout { grid-template-columns: 380px minmax(0, 1fr); }
     }
-    .product-layout img.pin { width: 100%; border-radius: 14px; }
+    .product-layout .photo { aspect-ratio: 1 / 1; background: #ffffff;
+                             padding: 16px; border-radius: 14px; }
+    .product-layout .photo img { width: 100%; height: 100%; object-fit: contain;
+                                 display: block; }
     .pros-cons { display: grid; gap: 16px; grid-template-columns: 1fr; }
     @media (min-width: 600px) { .pros-cons { grid-template-columns: 1fr 1fr; } }
     .pros-cons ul { background: var(--card); border: 1px solid #1f2933;
@@ -57,7 +62,9 @@
 <div class="grid">
   
   <a class="card" href="p/anker-gan-charger.html" style="text-decoration:none;color:inherit">
-    <img src="assets/pins/anker-gan-charger.jpg" alt="Anker 100W GaN USB-C Charger with Smart Display" loading="lazy">
+    
+    <div class="photo"><img src="assets/img/anker-gan-charger.jpg" alt="Anker 100W GaN USB-C Charger with Smart Display" loading="lazy"></div>
+    
     <div class="body">
       <h2>Anker 100W GaN USB-C Charger with Smart Display</h2>
       <div class="meta">
@@ -70,7 +77,9 @@
   </a>
   
   <a class="card" href="p/140w-macbook-charger-desk-setup.html" style="text-decoration:none;color:inherit">
-    <img src="assets/pins/140w-macbook-charger-desk-setup.jpg" alt="140W MacBook Charger with 6.6FT Magnetic Cable for Pro &amp; Air" loading="lazy">
+    
+    <div class="photo"><img src="assets/img/140w-macbook-charger-desk-setup.jpg" alt="140W MacBook Charger with 6.6FT Magnetic Cable for Pro &amp; Air" loading="lazy"></div>
+    
     <div class="body">
       <h2>140W MacBook Charger with 6.6FT Magnetic Cable for Pro &amp; Air</h2>
       <div class="meta">
@@ -83,7 +92,9 @@
   </a>
   
   <a class="card" href="p/echo-spot-smart-alarm-clock.html" style="text-decoration:none;color:inherit">
-    <img src="assets/pins/echo-spot-smart-alarm-clock.jpg" alt="Amazon Echo Spot: Smart Alarm Clock for Nightstands, Offices &amp; Kitchens" loading="lazy">
+    
+    <div class="photo"><img src="assets/img/echo-spot-smart-alarm-clock.jpg" alt="Amazon Echo Spot: Smart Alarm Clock for Nightstands, Offices &amp; Kitchens" loading="lazy"></div>
+    
     <div class="body">
       <h2>Amazon Echo Spot: Smart Alarm Clock for Nightstands, Offices &amp; Kitchens</h2>
       <div class="meta">
@@ -96,7 +107,9 @@
   </a>
   
   <a class="card" href="p/dreos-space-heater-desk.html" style="text-decoration:none;color:inherit">
-    <img src="assets/pins/dreos-space-heater-desk.jpg" alt="DREO Space Heater: Quiet 1500W Heat for Desk &amp; Bedroom" loading="lazy">
+    
+    <div class="photo"><img src="assets/img/dreos-space-heater-desk.jpg" alt="DREO Space Heater: Quiet 1500W Heat for Desk &amp; Bedroom" loading="lazy"></div>
+    
     <div class="body">
       <h2>DREO Space Heater: Quiet 1500W Heat for Desk &amp; Bedroom</h2>
       <div class="meta">
@@ -109,7 +122,9 @@
   </a>
   
   <a class="card" href="p/levoit-core-mini-p-air-purifier.html" style="text-decoration:none;color:inherit">
-    <img src="assets/pins/levoit-core-mini-p-air-purifier.jpg" alt="Levoit Core Mini-P Air Purifier for Desk, Bedroom &amp; Pet Odors" loading="lazy">
+    
+    <div class="photo"><img src="assets/img/levoit-core-mini-p-air-purifier.jpg" alt="Levoit Core Mini-P Air Purifier for Desk, Bedroom &amp; Pet Odors" loading="lazy"></div>
+    
     <div class="body">
       <h2>Levoit Core Mini-P Air Purifier for Desk, Bedroom &amp; Pet Odors</h2>
       <div class="meta">
@@ -122,7 +137,9 @@
   </a>
   
   <a class="card" href="p/65w-surface-charger.html" style="text-decoration:none;color:inherit">
-    <img src="assets/pins/65w-surface-charger.jpg" alt="65W Surface Charger for Pro, Laptop, Go &amp; Book | 10FT Cable" loading="lazy">
+    
+    <div class="photo"><img src="assets/img/65w-surface-charger.jpg" alt="65W Surface Charger for Pro, Laptop, Go &amp; Book | 10FT Cable" loading="lazy"></div>
+    
     <div class="body">
       <h2>65W Surface Charger for Pro, Laptop, Go &amp; Book | 10FT Cable</h2>
       <div class="meta">
@@ -135,7 +152,9 @@
   </a>
   
   <a class="card" href="p/hp-smart-blue-tip-charger-65w-45w.html" style="text-decoration:none;color:inherit">
-    <img src="assets/pins/hp-smart-blue-tip-charger-65w-45w.jpg" alt="HP Laptop Charger Replacement 65W 45W Smart Blue Tip Power Adapter" loading="lazy">
+    
+    <div class="photo"><img src="assets/img/hp-smart-blue-tip-charger-65w-45w.jpg" alt="HP Laptop Charger Replacement 65W 45W Smart Blue Tip Power Adapter" loading="lazy"></div>
+    
     <div class="body">
       <h2>HP Laptop Charger Replacement 65W 45W Smart Blue Tip Power Adapter</h2>
       <div class="meta">
@@ -148,7 +167,9 @@
   </a>
   
   <a class="card" href="p/hp-67xl-black-ink-cartridge.html" style="text-decoration:none;color:inherit">
-    <img src="assets/pins/hp-67xl-black-ink-cartridge.jpg" alt="HP 67XL Black High-Yield Ink Cartridge | Smart Home &amp; Desk Setup" loading="lazy">
+    
+    <div class="photo"><img src="assets/img/hp-67xl-black-ink-cartridge.jpg" alt="HP 67XL Black High-Yield Ink Cartridge | Smart Home &amp; Desk Setup" loading="lazy"></div>
+    
     <div class="body">
       <h2>HP 67XL Black High-Yield Ink Cartridge | Smart Home &amp; Desk Setup</h2>
       <div class="meta">
@@ -161,7 +182,9 @@
   </a>
   
   <a class="card" href="p/apple-macbook-neo-13-indigo.html" style="text-decoration:none;color:inherit">
-    <img src="assets/pins/apple-macbook-neo-13-indigo.jpg" alt="Apple MacBook Neo 13-inch: AI-Ready Indigo Laptop for Smart Desk Setups" loading="lazy">
+    
+    <div class="photo"><img src="assets/img/apple-macbook-neo-13-indigo.jpg" alt="Apple MacBook Neo 13-inch: AI-Ready Indigo Laptop for Smart Desk Setups" loading="lazy"></div>
+    
     <div class="body">
       <h2>Apple MacBook Neo 13-inch: AI-Ready Indigo Laptop for Smart Desk Setups</h2>
       <div class="meta">
@@ -174,7 +197,9 @@
   </a>
   
   <a class="card" href="p/apple-m5-macbook-air-13-midnight.html" style="text-decoration:none;color:inherit">
-    <img src="assets/pins/apple-m5-macbook-air-13-midnight.jpg" alt="Apple 2026 MacBook Air 13 M5 Midnight for Smart Desk Setup" loading="lazy">
+    
+    <div class="photo"><img src="assets/img/apple-m5-macbook-air-13-midnight.jpg" alt="Apple 2026 MacBook Air 13 M5 Midnight for Smart Desk Setup" loading="lazy"></div>
+    
     <div class="body">
       <h2>Apple 2026 MacBook Air 13 M5 Midnight for Smart Desk Setup</h2>
       <div class="meta">
@@ -187,7 +212,9 @@
   </a>
   
   <a class="card" href="p/apple-macbook-air-15-m5-midnight-desk-setup.html" style="text-decoration:none;color:inherit">
-    <img src="assets/pins/apple-macbook-air-15-m5-midnight-desk-setup.jpg" alt="Apple 2026 MacBook Air 15 M5: Midnight Desk Setup Upgrade" loading="lazy">
+    
+    <div class="photo"><img src="assets/img/apple-macbook-air-15-m5-midnight-desk-setup.jpg" alt="Apple 2026 MacBook Air 15 M5: Midnight Desk Setup Upgrade" loading="lazy"></div>
+    
     <div class="body">
       <h2>Apple 2026 MacBook Air 15 M5: Midnight Desk Setup Upgrade</h2>
       <div class="meta">
@@ -200,7 +227,9 @@
   </a>
   
   <a class="card" href="p/apple-2026-mac-mini-m6-desk-setup.html" style="text-decoration:none;color:inherit">
-    <img src="assets/pins/apple-2026-mac-mini-m6-desk-setup.jpg" alt="Apple 2026 Mac mini M6: Compact Desktop for Smart Desk Setups" loading="lazy">
+    
+    <div class="photo"><img src="assets/img/apple-2026-mac-mini-m6-desk-setup.jpg" alt="Apple 2026 Mac mini M6: Compact Desktop for Smart Desk Setups" loading="lazy"></div>
+    
     <div class="body">
       <h2>Apple 2026 Mac mini M6: Compact Desktop for Smart Desk Setups</h2>
       <div class="meta">
@@ -213,7 +242,9 @@
   </a>
   
   <a class="card" href="p/hp-64-ink-combo-smart-desk.html" style="text-decoration:none;color:inherit">
-    <img src="assets/pins/hp-64-ink-combo-smart-desk.jpg" alt="HP 64 Black &amp; Tri-Color Ink Combo Pack for Smart Home Office Printing" loading="lazy">
+    
+    <div class="photo"><img src="assets/img/hp-64-ink-combo-smart-desk.jpg" alt="HP 64 Black &amp; Tri-Color Ink Combo Pack for Smart Home Office Printing" loading="lazy"></div>
+    
     <div class="body">
       <h2>HP 64 Black &amp; Tri-Color Ink Combo Pack for Smart Home Office Printing</h2>
       <div class="meta">
